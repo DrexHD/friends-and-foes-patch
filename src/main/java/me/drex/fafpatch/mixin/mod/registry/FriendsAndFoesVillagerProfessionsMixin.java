@@ -3,8 +3,8 @@ package me.drex.fafpatch.mixin.mod.registry;
 import com.faboslav.friendsandfoes.common.init.FriendsAndFoesVillagerProfessions;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import com.teamresourceful.resourcefullib.common.registry.RegistryEntry;
-import com.teamresourceful.resourcefullib.common.registry.ResourcefulRegistry;
+import com.faboslav.friendsandfoes.common.registry.RegistryEntry;
+import com.faboslav.friendsandfoes.common.registry.RegistryProvider;
 import eu.pb4.polymer.core.api.utils.PolymerSyncedObject;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.entity.npc.villager.VillagerProfession;
@@ -20,11 +20,11 @@ public abstract class FriendsAndFoesVillagerProfessionsMixin {
         at = @At(
             value = "INVOKE",
             remap = false,
-            target = "Lcom/teamresourceful/resourcefullib/common/registry/ResourcefulRegistry;register(Ljava/lang/String;Ljava/util/function/Supplier;)Lcom/teamresourceful/resourcefullib/common/registry/RegistryEntry;"
+            target = "Lcom/faboslav/friendsandfoes/common/registry/RegistryProvider;register(Ljava/lang/String;Ljava/util/function/Supplier;)Lcom/faboslav/friendsandfoes/common/registry/RegistryEntry;"
         )
     )
     private static RegistryEntry<VillagerProfession> polymerify(
-        ResourcefulRegistry<VillagerProfession> instance, String s, Supplier<VillagerProfession> iSupplier,
+        RegistryProvider<VillagerProfession> instance, String s, Supplier<VillagerProfession> iSupplier,
         Operation<RegistryEntry<VillagerProfession>> original
     ) {
         RegistryEntry<VillagerProfession> registryEntry = original.call(instance, s, iSupplier);

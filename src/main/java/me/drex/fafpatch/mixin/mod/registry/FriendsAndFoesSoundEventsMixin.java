@@ -1,8 +1,8 @@
 package me.drex.fafpatch.mixin.mod.registry;
 
 import com.faboslav.friendsandfoes.common.init.FriendsAndFoesSoundEvents;
-import com.teamresourceful.resourcefullib.common.registry.HolderRegistryEntry;
-import com.teamresourceful.resourcefullib.common.registry.RegistryEntry;
+import com.faboslav.friendsandfoes.common.registry.HolderRegistryEntry;
+import com.faboslav.friendsandfoes.common.registry.RegistryEntry;
 import eu.pb4.polymer.core.api.other.PolymerSoundEvent;
 import net.minecraft.sounds.SoundEvent;
 import org.spongepowered.asm.mixin.Mixin;
@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(FriendsAndFoesSoundEvents.class)
 public abstract class FriendsAndFoesSoundEventsMixin {
     @Inject(
-        method = "registerSoundEvent(Ljava/lang/String;)Lcom/teamresourceful/resourcefullib/common/registry/RegistryEntry;",
+        method = "registerSoundEvent(Ljava/lang/String;)Lcom/faboslav/friendsandfoes/common/registry/RegistryEntry;",
         remap = false,
         at = @At("TAIL")
     )
@@ -22,7 +22,7 @@ public abstract class FriendsAndFoesSoundEventsMixin {
     }
 
     @Inject(
-        method = "registerSoundEvent(Ljava/lang/String;F)Lcom/teamresourceful/resourcefullib/common/registry/RegistryEntry;",
+        method = "registerSoundEvent(Ljava/lang/String;F)Lcom/faboslav/friendsandfoes/common/registry/RegistryEntry;",
         remap = false,
         at = @At("TAIL")
     )

@@ -3,7 +3,7 @@ package me.drex.fafpatch.mixin.mod.registry;
 import com.faboslav.friendsandfoes.common.init.FriendsAndFoesPotions;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import com.teamresourceful.resourcefullib.common.registry.HolderRegistryEntry;
+import com.faboslav.friendsandfoes.common.registry.HolderRegistryEntry;
 import eu.pb4.polymer.core.api.other.SimplePolymerPotion;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.item.alchemy.Potion;

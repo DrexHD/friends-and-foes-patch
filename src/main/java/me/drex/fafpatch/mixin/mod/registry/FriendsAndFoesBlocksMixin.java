@@ -3,7 +3,7 @@ package me.drex.fafpatch.mixin.mod.registry;
 import com.faboslav.friendsandfoes.common.block.CrabEggBlock;
 import com.faboslav.friendsandfoes.common.block.PenguinEggBlock;
 import com.faboslav.friendsandfoes.common.init.FriendsAndFoesBlocks;
-import com.teamresourceful.resourcefullib.common.registry.RegistryEntry;
+import com.faboslav.friendsandfoes.common.registry.RegistryEntry;
 import eu.pb4.factorytools.api.block.model.generic.BlockStateModelManager;
 import eu.pb4.polymer.core.api.block.PolymerBlock;
 import eu.pb4.polymer.virtualentity.api.BlockWithElementHolder;

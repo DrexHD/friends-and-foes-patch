@@ -1,7 +1,7 @@
 package me.drex.fafpatch.mixin.mod.registry;
 
 import com.faboslav.friendsandfoes.common.init.FriendsAndFoesItems;
-import com.teamresourceful.resourcefullib.common.registry.RegistryEntry;
+import com.faboslav.friendsandfoes.common.registry.RegistryEntry;
 import eu.pb4.polymer.core.api.item.PolymerItem;
 import me.drex.fafpatch.impl.item.PolyBaseItem;
 import net.minecraft.world.entity.EntityType;
@@ -19,7 +19,7 @@ import java.util.function.Supplier;
 @Mixin(FriendsAndFoesItems.class)
 public abstract class FriendsAndFoesItemsMixin {
     @Inject(
-        method = "registerItem(Ljava/lang/String;Ljava/util/function/BooleanSupplier;Ljava/util/function/Function;Ljava/util/function/Supplier;)Lcom/teamresourceful/resourcefullib/common/registry/RegistryEntry;",
+        method = "registerItem(Ljava/lang/String;Ljava/util/function/BooleanSupplier;Ljava/util/function/Function;Ljava/util/function/Supplier;)Lcom/faboslav/friendsandfoes/common/registry/RegistryEntry;",
         remap = false,
         at = @At("TAIL")
     )

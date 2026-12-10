@@ -3,8 +3,8 @@ package me.drex.fafpatch.mixin.mod.registry;
 import com.faboslav.friendsandfoes.common.init.FriendsAndFoesEntityTypes;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import com.teamresourceful.resourcefullib.common.registry.RegistryEntry;
-import com.teamresourceful.resourcefullib.common.registry.ResourcefulRegistry;
+import com.faboslav.friendsandfoes.common.registry.RegistryEntry;
+import com.faboslav.friendsandfoes.common.registry.RegistryProvider;
 import eu.pb4.polymer.core.api.entity.PolymerEntityUtils;
 import me.drex.fafpatch.impl.entity.BasePolymerEntity;
 import net.minecraft.world.entity.Entity;
@@ -21,10 +21,10 @@ public abstract class FriendsAndFoesEntityTypesMixin {
         at = @At(
             value = "INVOKE",
             remap = false,
-            target = "Lcom/teamresourceful/resourcefullib/common/registry/ResourcefulRegistry;register(Ljava/lang/String;Ljava/util/function/Supplier;)Lcom/teamresourceful/resourcefullib/common/registry/RegistryEntry;"
+            target = "Lcom/faboslav/friendsandfoes/common/registry/RegistryProvider;register(Ljava/lang/String;Ljava/util/function/Supplier;)Lcom/faboslav/friendsandfoes/common/registry/RegistryEntry;"
         )
     )
-    private static RegistryEntry<EntityType<?>> polymerify(ResourcefulRegistry<EntityType<?>> instance, String s, Supplier<EntityType<?>> iSupplier, Operation<RegistryEntry<EntityType<?>>> original) {
+    private static RegistryEntry<EntityType<?>> polymerify(RegistryProvider<EntityType<?>> instance, String s, Supplier<EntityType<?>> iSupplier, Operation<RegistryEntry<EntityType<?>>> original) {
         RegistryEntry<EntityType<?>> registryEntry = original.call(instance, s, iSupplier);
         PolymerEntityUtils.registerOverlay(registryEntry.get(), x -> new BasePolymerEntity((Entity) x));
         return registryEntry;

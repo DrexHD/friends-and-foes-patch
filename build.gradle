@@ -1,7 +1,7 @@
 import org.jetbrains.changelog.Changelog
 
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.18-SNAPSHOT'
+    id 'net.fabricmc.fabric-loom' version '1.19-SNAPSHOT'
     id 'maven-publish'
     id "me.modmuss50.mod-publish-plugin" version "2.2.1"
     id 'org.jetbrains.changelog' version '2.+'
@@ -41,7 +41,6 @@ dependencies {
     }
 
     implementation("dev.isxander:yet-another-config-lib:${project.yacl_version}")
-    implementation("com.teamresourceful.resourcefullib:${project.resourcefullib_version}")
 
     implementation include("eu.pb4:factorytools:${project.factorytools_version}")
     implementation "eu.pb4:polymer-core:${project.polymer_version}"
